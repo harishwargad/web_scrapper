@@ -1,5 +1,5 @@
 from config import COUNTRIES_CSV
-from scrapers.scrapeThisSite import scrape_countries
+from src.scrapers.scrape_this_site import scrape_countries
 
 
 def main():
